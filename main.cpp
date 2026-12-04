@@ -2,6 +2,8 @@
 #include "menu.h"
 #include "addition.h"
 #include "soustraction.h"
+#include "division.h"
+#include "multiplication.h"
 // [includes]
 int main()
 {
@@ -28,8 +30,14 @@ int main()
         case 2:
             std::cout << "Résultat : " << soustraction(a, b) << '\n';
             break;
+        case 4:
+            std::cout << "Résultat : " << division(a, b) << '\n';
+            break;
+        case 3:
+            std::cout << "Résultat : " << multiplication(a, b) << '\n';
+            break;
         // [operations]
-        default:
+        default :
             std::cout << "Opération pas encore disponible\n";
         }
     }
